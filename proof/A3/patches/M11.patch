@@ -1,0 +1,11 @@
+--- a/baseline.py
++++ b/baseline.py
+@@ -93,7 +93,7 @@
+             if len(result.get(key, [])) != SLOTS:
+                 raise AmpError("BASELINE_BAD_LENGTH", key)
+         stored = {k: (list(v) if isinstance(v, list) else v) for k, v in result.items()}
+-        stored["version"] = len(self._versions) + 1
++        stored["version"] = len(self._versions)
+         stored["digest"] = canonical_hash(stored)
+         self._versions.append(stored)
+         return stored["version"]

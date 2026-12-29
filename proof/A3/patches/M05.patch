@@ -1,0 +1,11 @@
+--- a/metering.py
++++ b/metering.py
+@@ -9,7 +9,7 @@
+ def slot_of(ts_min):
+     if not isinstance(ts_min, int) or isinstance(ts_min, bool) or ts_min < 0 or ts_min >= 1440:
+         raise AmpError("METER_BAD_TS", str(ts_min))
+-    return ts_min // SLOT_MINUTES
++    return ts_min // 10
+ 
+ 
+ def align_day(readings):

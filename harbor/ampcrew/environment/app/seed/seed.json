@@ -1,0 +1,691 @@
+{
+ "accounts": [
+  "ACC-01",
+  "ACC-02",
+  "ACC-03",
+  "ACC-04"
+ ],
+ "assets": [
+  {
+   "account_id": "ACC-01",
+   "asset_id": "AST-001",
+   "meter_no": "MTR-001",
+   "rated_kw": 120,
+   "resource_type": "solar",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-01",
+   "asset_id": "AST-002",
+   "meter_no": "MTR-002",
+   "rated_kw": 80,
+   "resource_type": "storage",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-02",
+   "asset_id": "AST-003",
+   "meter_no": "MTR-003",
+   "rated_kw": 60,
+   "resource_type": "ev_charger",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-02",
+   "asset_id": "AST-003",
+   "meter_no": "MTR-003",
+   "rated_kw": 80,
+   "resource_type": "ev_charger",
+   "version": 2
+  },
+  {
+   "account_id": "ACC-02",
+   "asset_id": "AST-004",
+   "meter_no": "MTR-004",
+   "rated_kw": 45,
+   "resource_type": "flex_load",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-03",
+   "asset_id": "AST-005",
+   "meter_no": "MTR-005",
+   "rated_kw": 200,
+   "resource_type": "solar",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-03",
+   "asset_id": "AST-006",
+   "meter_no": "MTR-006",
+   "rated_kw": 150,
+   "resource_type": "storage",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-03",
+   "asset_id": "AST-006",
+   "meter_no": "MTR-006",
+   "rated_kw": 170,
+   "resource_type": "storage",
+   "version": 2
+  },
+  {
+   "account_id": "ACC-04",
+   "asset_id": "AST-007",
+   "meter_no": "MTR-007",
+   "rated_kw": 90,
+   "resource_type": "ev_charger",
+   "version": 1
+  },
+  {
+   "account_id": "ACC-04",
+   "asset_id": "AST-008",
+   "meter_no": "MTR-008",
+   "rated_kw": 30,
+   "resource_type": "flex_load",
+   "version": 1
+  }
+ ],
+ "bids": [
+  {
+   "bid_id": "BID-001",
+   "event_id": "EV-001",
+   "min_response_rate": 0.5,
+   "offered_kw": 55,
+   "participant_id": "PART-01",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 11,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 21,
+     "to_kw": 55
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-002",
+   "event_id": "EV-002",
+   "min_response_rate": 0.5,
+   "offered_kw": 60,
+   "participant_id": "PART-02",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 12,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 22,
+     "to_kw": 60
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-003",
+   "event_id": "EV-003",
+   "min_response_rate": 0.5,
+   "offered_kw": 65,
+   "participant_id": "PART-03",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 13,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 23,
+     "to_kw": 65
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-004",
+   "event_id": "EV-004",
+   "min_response_rate": 0.5,
+   "offered_kw": 70,
+   "participant_id": "PART-04",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 14,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 24,
+     "to_kw": 70
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-005",
+   "event_id": "EV-005",
+   "min_response_rate": 0.5,
+   "offered_kw": 75,
+   "participant_id": "PART-05",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 15,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 25,
+     "to_kw": 75
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-006",
+   "event_id": "EV-006",
+   "min_response_rate": 0.5,
+   "offered_kw": 80,
+   "participant_id": "PART-06",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 16,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 26,
+     "to_kw": 80
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-007",
+   "event_id": "EV-007",
+   "min_response_rate": 0.5,
+   "offered_kw": 85,
+   "participant_id": "PART-01",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 17,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 27,
+     "to_kw": 85
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-008",
+   "event_id": "EV-008",
+   "min_response_rate": 0.5,
+   "offered_kw": 90,
+   "participant_id": "PART-02",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 18,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 28,
+     "to_kw": 90
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-009",
+   "event_id": "EV-009",
+   "min_response_rate": 0.5,
+   "offered_kw": 95,
+   "participant_id": "PART-03",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 19,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 29,
+     "to_kw": 95
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-010",
+   "event_id": "EV-010",
+   "min_response_rate": 0.5,
+   "offered_kw": 100,
+   "participant_id": "PART-04",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 20,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 30,
+     "to_kw": 100
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-011",
+   "event_id": "EV-011",
+   "min_response_rate": 0.5,
+   "offered_kw": 105,
+   "participant_id": "PART-05",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 21,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 31,
+     "to_kw": 105
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-012",
+   "event_id": "EV-012",
+   "min_response_rate": 0.5,
+   "offered_kw": 110,
+   "participant_id": "PART-06",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 22,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 32,
+     "to_kw": 110
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-013",
+   "event_id": "EV-001",
+   "min_response_rate": 0.5,
+   "offered_kw": 115,
+   "participant_id": "PART-01",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 23,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 33,
+     "to_kw": 115
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-014",
+   "event_id": "EV-002",
+   "min_response_rate": 0.5,
+   "offered_kw": 120,
+   "participant_id": "PART-02",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 24,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 34,
+     "to_kw": 120
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-015",
+   "event_id": "EV-003",
+   "min_response_rate": 0.5,
+   "offered_kw": 125,
+   "participant_id": "PART-03",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 25,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 35,
+     "to_kw": 125
+    }
+   ]
+  },
+  {
+   "bid_id": "BID-016",
+   "event_id": "EV-004",
+   "min_response_rate": 0.5,
+   "offered_kw": 130,
+   "participant_id": "PART-04",
+   "penalty_cents_per_kwh": 4,
+   "tiers": [
+    {
+     "from_kw": 0,
+     "price_cents_per_kwh": 26,
+     "to_kw": 50
+    },
+    {
+     "from_kw": 50,
+     "price_cents_per_kwh": 36,
+     "to_kw": 130
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "deadline_min": 60,
+   "event_id": "EV-001",
+   "offered_kw": 110,
+   "state": "accepted"
+  },
+  {
+   "deadline_min": 120,
+   "event_id": "EV-002",
+   "offered_kw": 120,
+   "state": "dispatched"
+  },
+  {
+   "deadline_min": 180,
+   "event_id": "EV-003",
+   "offered_kw": 130,
+   "state": "evaluated"
+  },
+  {
+   "deadline_min": 240,
+   "event_id": "EV-004",
+   "offered_kw": 140,
+   "state": "invited"
+  },
+  {
+   "deadline_min": 300,
+   "event_id": "EV-005",
+   "offered_kw": 150,
+   "state": "accepted"
+  },
+  {
+   "deadline_min": 360,
+   "event_id": "EV-006",
+   "offered_kw": 160,
+   "state": "dispatched"
+  },
+  {
+   "deadline_min": 420,
+   "event_id": "EV-007",
+   "offered_kw": 170,
+   "state": "evaluated"
+  },
+  {
+   "deadline_min": 480,
+   "event_id": "EV-008",
+   "offered_kw": 180,
+   "state": "invited"
+  },
+  {
+   "deadline_min": 540,
+   "event_id": "EV-009",
+   "offered_kw": 190,
+   "state": "accepted"
+  },
+  {
+   "deadline_min": 600,
+   "event_id": "EV-010",
+   "offered_kw": 200,
+   "state": "dispatched"
+  },
+  {
+   "deadline_min": 660,
+   "event_id": "EV-011",
+   "offered_kw": 210,
+   "state": "evaluated"
+  },
+  {
+   "deadline_min": 720,
+   "event_id": "EV-012",
+   "offered_kw": 220,
+   "state": "invited"
+  }
+ ],
+ "meter_day": {
+  "load_kw": [
+   92.0,
+   92.5,
+   93.0,
+   93.5,
+   94.0,
+   94.5,
+   95.0,
+   95.5,
+   96.0,
+   96.5,
+   97.0,
+   97.5,
+   98.0,
+   98.5,
+   99.0,
+   99.5,
+   100.0,
+   100.5,
+   101.0,
+   101.5,
+   102.0,
+   102.5,
+   103.0,
+   103.5,
+   92.0,
+   92.5,
+   93.0,
+   93.5,
+   94.0,
+   94.5,
+   95.0,
+   95.5,
+   96.0,
+   96.5,
+   97.0,
+   97.5,
+   98.0,
+   98.5,
+   99.0,
+   99.5,
+   100.0,
+   100.5,
+   101.0,
+   101.5,
+   102.0,
+   102.5,
+   103.0,
+   103.5,
+   92.0,
+   92.5,
+   93.0,
+   93.5,
+   94.0,
+   94.5,
+   95.0,
+   95.5,
+   96.0,
+   96.5,
+   97.0,
+   97.5,
+   98.0,
+   98.5,
+   99.0,
+   99.5,
+   100.0,
+   100.5,
+   101.0,
+   101.5,
+   102.0,
+   102.5,
+   103.0,
+   103.5,
+   92.0,
+   92.5,
+   93.0,
+   93.5,
+   94.0,
+   94.5,
+   95.0,
+   95.5,
+   96.0,
+   96.5,
+   97.0,
+   97.5,
+   98.0,
+   98.5,
+   99.0,
+   99.5,
+   100.0,
+   100.5,
+   101.0,
+   101.5,
+   102.0,
+   102.5,
+   103.0,
+   103.5
+  ],
+  "meter_id": "MTR-001"
+ },
+ "seed": 20261229,
+ "settles": [
+  {
+   "amount_cents": 10137,
+   "event_id": "EV-001",
+   "settle_id": "SET-001"
+  },
+  {
+   "amount_cents": 10274,
+   "event_id": "EV-002",
+   "settle_id": "SET-002"
+  },
+  {
+   "amount_cents": 10411,
+   "event_id": "EV-003",
+   "settle_id": "SET-003"
+  },
+  {
+   "amount_cents": 10548,
+   "event_id": "EV-004",
+   "settle_id": "SET-004"
+  },
+  {
+   "amount_cents": 10685,
+   "event_id": "EV-005",
+   "settle_id": "SET-005"
+  },
+  {
+   "amount_cents": 10822,
+   "event_id": "EV-006",
+   "settle_id": "SET-006"
+  },
+  {
+   "amount_cents": 10959,
+   "event_id": "EV-007",
+   "settle_id": "SET-007"
+  },
+  {
+   "amount_cents": 11096,
+   "event_id": "EV-008",
+   "settle_id": "SET-008"
+  },
+  {
+   "amount_cents": 11233,
+   "event_id": "EV-009",
+   "settle_id": "SET-009"
+  },
+  {
+   "amount_cents": 11370,
+   "event_id": "EV-010",
+   "settle_id": "SET-010"
+  },
+  {
+   "amount_cents": 11507,
+   "event_id": "EV-011",
+   "settle_id": "SET-011"
+  },
+  {
+   "amount_cents": 11644,
+   "event_id": "EV-012",
+   "settle_id": "SET-012"
+  },
+  {
+   "amount_cents": 11781,
+   "event_id": "EV-001",
+   "settle_id": "SET-013"
+  },
+  {
+   "amount_cents": 11918,
+   "event_id": "EV-002",
+   "settle_id": "SET-014"
+  },
+  {
+   "amount_cents": 12055,
+   "event_id": "EV-003",
+   "settle_id": "SET-015"
+  },
+  {
+   "amount_cents": 12192,
+   "event_id": "EV-004",
+   "settle_id": "SET-016"
+  },
+  {
+   "amount_cents": 12329,
+   "event_id": "EV-005",
+   "settle_id": "SET-017"
+  },
+  {
+   "amount_cents": 12466,
+   "event_id": "EV-006",
+   "settle_id": "SET-018"
+  },
+  {
+   "amount_cents": 12603,
+   "event_id": "EV-007",
+   "settle_id": "SET-019"
+  },
+  {
+   "amount_cents": 12740,
+   "event_id": "EV-008",
+   "settle_id": "SET-020"
+  }
+ ],
+ "synthetic": true
+}

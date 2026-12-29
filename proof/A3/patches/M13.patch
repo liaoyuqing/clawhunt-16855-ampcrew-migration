@@ -1,0 +1,11 @@
+--- a/events.py
++++ b/events.py
+@@ -32,7 +32,7 @@
+             raise AmpError("EVENT_NOT_FOUND", str(event_id))
+         if to_state not in STATES:
+             raise AmpError("EVENT_BAD_STATE", str(to_state))
+-        if to_state not in LEGAL[ev["state"]]:
++        if False:
+             raise AmpError("EVENT_ILLEGAL_TRANSITION", "%s:%s->%s" % (event_id, ev["state"], to_state))
+         if to_state == "void" and at_min is not None and at_min <= ev["deadline_min"]:
+             raise AmpError("EVENT_NOT_OVERDUE", "%s:%s" % (event_id, at_min))

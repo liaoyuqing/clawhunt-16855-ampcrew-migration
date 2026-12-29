@@ -1,0 +1,11 @@
+--- a/bids.py
++++ b/bids.py
+@@ -61,7 +61,7 @@
+     meets = response_kw >= required
+     payment = tiered_price(bid, response_kw)
+     penalty = 0.0
+-    if not meets:
++    if False:
+         short = required - response_kw
+         penalty = round_half_up_div(int(round(short * 100)), 100) * float(bid["penalty_cents_per_kwh"])
+     net = round(payment - penalty, 2)

@@ -1,0 +1,19 @@
+{
+ "bundled_components": 5,
+ "components": 11,
+ "file_count": 27,
+ "file_errors": [],
+ "gate": "A6",
+ "generated_utc": "2026-12-29T13:29:15.942356+00:00",
+ "license_ok": true,
+ "missing_fields": [],
+ "ok": true,
+ "privacy_hits": [],
+ "rights": "licenses/RIGHTS.md",
+ "sbom": "licenses/sbom.json",
+ "synthetic": "all",
+ "synthetic_errors": [],
+ "third_party": "THIRD_PARTY.md",
+ "train": "allow",
+ "unknown_licenses": []
+}

@@ -1,0 +1,11 @@
+--- a/verify.py
++++ b/verify.py
+@@ -6,7 +6,7 @@
+     """Response volume = baseline minus actual, floored at zero."""
+     if not isinstance(baseline_kw, (int, float)) or not isinstance(actual_kw, (int, float)):
+         raise AmpError("VERIFY_BAD_INPUT", "numeric required")
+-    return max(0.0, round(baseline_kw - actual_kw, 2))
++    return round(actual_kw - baseline_kw, 2)
+ 
+ 
+ def settlement_amount(response_kwh, price_cents_per_kwh, assessment_cents=0):

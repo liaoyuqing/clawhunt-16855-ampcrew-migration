@@ -1,0 +1,8 @@
+{
+ "bad_dropped": 1,
+ "ledger_rows": 2,
+ "missing_filled": 1,
+ "ok": true,
+ "slots": 96,
+ "total_kwh": 2346.0
+}

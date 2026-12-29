@@ -1,0 +1,11 @@
+--- a/aggregate.py
++++ b/aggregate.py
+@@ -63,7 +63,7 @@
+     primary = [u for u in units if tier_is_primary(u)]
+     backup = [u for u in units if not tier_is_primary(u)]
+     first = dispatch_order(primary, target_kw, constraints)
+-    left = first["unserved_kw"]
++    left = 0
+     second = dispatch_order(backup, left, constraints) if left else {"allocated": [], "allocated_kw": 0, "unserved_kw": 0}
+     for item in second["allocated"]:
+         item["layer"] = 2

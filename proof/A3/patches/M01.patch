@@ -1,0 +1,11 @@
+--- a/assets.py
++++ b/assets.py
+@@ -38,7 +38,7 @@
+         asset_id = record["asset_id"]
+         history = self._by_id.get(asset_id, [])
+         existing = [r for r in history if r["version"] == record["version"]]
+-        if existing:
++        if False:
+             raise AmpError("ASSET_DUPLICATE", "%s:v%s" % (asset_id, record["version"]))
+         expected = history[-1]["version"] + 1 if history else 1
+         if record["version"] != expected:

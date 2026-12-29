@@ -1,0 +1,3 @@
+# mutant M02 suite=Suite01Asset file=assets.py note=version gap check removed
+SUITE Suite01Asset FAIL
+AMP_SUITES passed=0/1

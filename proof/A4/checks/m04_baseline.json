@@ -1,0 +1,11 @@
+{
+ "confidence": 0.67,
+ "ok": true,
+ "regression_slope_mean": 6.2,
+ "similar_day_days": [
+  "D-02",
+  "D-03"
+ ],
+ "values": 96,
+ "version": 1
+}

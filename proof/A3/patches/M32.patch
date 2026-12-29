@@ -1,0 +1,11 @@
+--- a/migration.py
++++ b/migration.py
+@@ -28,7 +28,7 @@
+     target = map_table(table_name)
+     out = {}
+     for key, value in row.items():
+-        out[camel_case(key)] = value
++        out[key] = value
+     out["_table"] = target
+     return out
+ 

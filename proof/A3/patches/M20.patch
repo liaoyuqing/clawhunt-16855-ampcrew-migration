@@ -1,0 +1,11 @@
+--- a/aggregate.py
++++ b/aggregate.py
+@@ -22,7 +22,7 @@
+             feeders.setdefault(u.get("feeder"), []).append(u.get("available_kw", 0))
+         for feeder, caps in feeders.items():
+             fl = constraints.get("feeder_kw", {}).get(feeder)
+-            if fl is not None and sum(caps) > fl:
++            if False:
+                 total -= sum(caps) - fl
+         result[region] = max(0, total)
+     return result

@@ -1,0 +1,11 @@
+--- a/bids.py
++++ b/bids.py
+@@ -47,7 +47,7 @@
+     total = 0.0
+     for tier in bid["tiers"]:
+         lo, hi = tier["from_kw"], tier["to_kw"]
+-        take = min(max(kw, lo), hi) - lo
++        take = hi - lo
+         if take > 0:
+             total += take * tier["price_cents_per_kwh"]
+     return round(total, 2)

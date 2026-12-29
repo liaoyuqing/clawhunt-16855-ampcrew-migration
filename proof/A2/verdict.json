@@ -1,0 +1,47 @@
+{
+ "empty": {
+  "exit_code": 1,
+  "passed": 0,
+  "stderr_tail": "",
+  "stdout_tail": ">\\n    from ampcrew.assets import AssetBook  # noqa: E402\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nModuleNotFoundError: No module named 'ampcrew.assets'\\n\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nFAILED (errors=1)\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite08Recon\": {\n   \"passed\": false,\n   \"returncode\": 1,\n   \"stderr\": \"======================================================================\\nERROR: test_ampcrew (unittest.loader._FailedTest.test_ampcrew)\\n----------------------------------------------------------------------\\nImportError: Failed to import test module: test_ampcrew\\nTraceback (most recent call last):\\n  File \\\"/usr/local/lib/python3.11/unittest/loader.py\\\", line 162, in loadTestsFromName\\n    module = __import__(module_name)\\n             ^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/tests/test_ampcrew.py\\\", line 13, in <module>\\n    from ampcrew.assets import AssetBook  # noqa: E402\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nModuleNotFoundError: No module named 'ampcrew.assets'\\n\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nFAILED (errors=1)\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite09Batch\": {\n   \"passed\": false,\n   \"returncode\": 1,\n   \"stderr\": \"======================================================================\\nERROR: test_ampcrew (unittest.loader._FailedTest.test_ampcrew)\\n----------------------------------------------------------------------\\nImportError: Failed to import test module: test_ampcrew\\nTraceback (most recent call last):\\n  File \\\"/usr/local/lib/python3.11/unittest/loader.py\\\", line 162, in loadTestsFromName\\n    module = __import__(module_name)\\n             ^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/tests/test_ampcrew.py\\\", line 13, in <module>\\n    from ampcrew.assets import AssetBook  # noqa: E402\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nModuleNotFoundError: No module named 'ampcrew.assets'\\n\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nFAILED (errors=1)\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite10Migration\": {\n   \"passed\": false,\n   \"returncode\": 1,\n   \"stderr\": \"======================================================================\\nERROR: test_ampcrew (unittest.loader._FailedTest.test_ampcrew)\\n----------------------------------------------------------------------\\nImportError: Failed to import test module: test_ampcrew\\nTraceback (most recent call last):\\n  File \\\"/usr/local/lib/python3.11/unittest/loader.py\\\", line 162, in loadTestsFromName\\n    module = __import__(module_name)\\n             ^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/tests/test_ampcrew.py\\\", line 13, in <module>\\n    from ampcrew.assets import AssetBook  # noqa: E402\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nModuleNotFoundError: No module named 'ampcrew.assets'\\n\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nFAILED (errors=1)\\n\",\n   \"stdout\": \"\"\n  }\n },\n \"total\": 10\n}\n",
+  "suites": {
+   "Suite01Asset": false,
+   "Suite02Metering": false,
+   "Suite03Baseline": false,
+   "Suite04Events": false,
+   "Suite05Bids": false,
+   "Suite06Aggregate": false,
+   "Suite07Verify": false,
+   "Suite08Recon": false,
+   "Suite09Batch": false,
+   "Suite10Migration": false
+  },
+  "total": 10
+ },
+ "gate": "A2",
+ "generated_utc": "2026-12-29T13:12:11.095806+00:00",
+ "gold": {
+  "exit_code": 0,
+  "passed": 10,
+  "stderr_tail": "",
+  "stdout_tail": "SOLVE_OK reference installed\nSUITE Suite01Asset PASS\nSUITE Suite02Metering PASS\nSUITE Suite03Baseline PASS\nSUITE Suite04Events PASS\nSUITE Suite05Bids PASS\nSUITE Suite06Aggregate PASS\nSUITE Suite07Verify PASS\nSUITE Suite08Recon PASS\nSUITE Suite09Batch PASS\nSUITE Suite10Migration PASS\nAMP_SUITES passed=10/10\n{\n \"app\": \"/app\",\n \"passed\": 10,\n \"suites\": {\n  \"Suite01Asset\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 7 tests in 0.001s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite02Metering\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 6 tests in 0.004s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite03Baseline\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 4 tests in 0.002s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite04Events\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 5 tests in 0.000s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite05Bids\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 5 tests in 0.000s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite06Aggregate\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 4 tests in 0.000s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite07Verify\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 4 tests in 0.001s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite08Recon\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 3 tests in 0.000s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite09Batch\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 4 tests in 0.001s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  },\n  \"Suite10Migration\": {\n   \"passed\": true,\n   \"returncode\": 0,\n   \"stderr\": \"----------------------------------------------------------------------\\nRan 5 tests in 0.001s\\n\\nOK\\n\",\n   \"stdout\": \"\"\n  }\n },\n \"total\": 10\n}\n",
+  "suites": {
+   "Suite01Asset": true,
+   "Suite02Metering": true,
+   "Suite03Baseline": true,
+   "Suite04Events": true,
+   "Suite05Bids": true,
+   "Suite06Aggregate": true,
+   "Suite07Verify": true,
+   "Suite08Recon": true,
+   "Suite09Batch": true,
+   "Suite10Migration": true
+  },
+  "total": 10
+ },
+ "image": "ampcrew-env:16855",
+ "image_id": "sha256:8cbb2358b3a2fa001ab83f7443e4c4d44a480f0519cd6dc078bf7075cd8a0f4a",
+ "network": "none",
+ "ok": true,
+ "user": 10001
+}

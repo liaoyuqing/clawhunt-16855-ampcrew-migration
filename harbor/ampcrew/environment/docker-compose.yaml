@@ -1,0 +1,14 @@
+# Optional convenience compose file. The Harbor grader builds environment/Dockerfile directly.
+services:
+  ampcrew:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ampcrew-env:16855
+    user: "10001:10001"
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp
+    working_dir: /app
+    command: ["python3", "/app/tools/selfcheck.py"]

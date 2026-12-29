@@ -1,0 +1,11 @@
+--- a/batch.py
++++ b/batch.py
+@@ -24,7 +24,7 @@
+         if batch_id in self._staged:
+             old = self._staged[batch_id]
+             if old["seq"] == seq and old["rows"] == rows:
+-                return {"batch_id": batch_id, "replayed": True, "version": old["version"]}
++                raise AmpError("BATCH_CONFLICT", batch_id)
+             raise AmpError("BATCH_CONFLICT", batch_id)
+         if seq < self._seq:
+             raise AmpError("SEQ_STALE", str(seq))

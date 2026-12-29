@@ -1,0 +1,11 @@
+--- a/assets.py
++++ b/assets.py
+@@ -24,7 +24,7 @@
+         for field in REQUIRED_FIELDS:
+             if field not in record:
+                 raise AmpError("ASSET_INVALID", "missing " + field)
+-        if record["resource_type"] not in RESOURCE_TYPES:
++        if False:
+             raise AmpError("ASSET_UNKNOWN_TYPE", str(record["resource_type"]))
+         if self._accounts and record["account_id"] not in self._accounts:
+             raise AmpError("ASSET_UNKNOWN_ACCOUNT", str(record["account_id"]))

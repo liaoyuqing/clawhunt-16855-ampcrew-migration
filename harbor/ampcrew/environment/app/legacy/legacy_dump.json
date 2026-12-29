@@ -1,0 +1,819 @@
+{
+ "meta": {
+  "seed": 20261229,
+  "settlement_total": 228770,
+  "total_rows": 154
+ },
+ "tables": {
+  "t_asset": [
+   {
+    "account_id": "ACC-01",
+    "asset_id": "AST-001",
+    "meter_no": "MTR-001",
+    "rated_kw": 120,
+    "resource_type": "solar",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-01",
+    "asset_id": "AST-002",
+    "meter_no": "MTR-002",
+    "rated_kw": 80,
+    "resource_type": "storage",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-02",
+    "asset_id": "AST-003",
+    "meter_no": "MTR-003",
+    "rated_kw": 60,
+    "resource_type": "ev_charger",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-02",
+    "asset_id": "AST-003",
+    "meter_no": "MTR-003",
+    "rated_kw": 80,
+    "resource_type": "ev_charger",
+    "version": 2
+   },
+   {
+    "account_id": "ACC-02",
+    "asset_id": "AST-004",
+    "meter_no": "MTR-004",
+    "rated_kw": 45,
+    "resource_type": "flex_load",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-03",
+    "asset_id": "AST-005",
+    "meter_no": "MTR-005",
+    "rated_kw": 200,
+    "resource_type": "solar",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-03",
+    "asset_id": "AST-006",
+    "meter_no": "MTR-006",
+    "rated_kw": 150,
+    "resource_type": "storage",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-03",
+    "asset_id": "AST-006",
+    "meter_no": "MTR-006",
+    "rated_kw": 170,
+    "resource_type": "storage",
+    "version": 2
+   },
+   {
+    "account_id": "ACC-04",
+    "asset_id": "AST-007",
+    "meter_no": "MTR-007",
+    "rated_kw": 90,
+    "resource_type": "ev_charger",
+    "version": 1
+   },
+   {
+    "account_id": "ACC-04",
+    "asset_id": "AST-008",
+    "meter_no": "MTR-008",
+    "rated_kw": 30,
+    "resource_type": "flex_load",
+    "version": 1
+   }
+  ],
+  "t_bid": [
+   {
+    "bid_id": "BID-001",
+    "event_id": "EV-001",
+    "offered_kw": 55
+   },
+   {
+    "bid_id": "BID-002",
+    "event_id": "EV-002",
+    "offered_kw": 60
+   },
+   {
+    "bid_id": "BID-003",
+    "event_id": "EV-003",
+    "offered_kw": 65
+   },
+   {
+    "bid_id": "BID-004",
+    "event_id": "EV-004",
+    "offered_kw": 70
+   },
+   {
+    "bid_id": "BID-005",
+    "event_id": "EV-005",
+    "offered_kw": 75
+   },
+   {
+    "bid_id": "BID-006",
+    "event_id": "EV-006",
+    "offered_kw": 80
+   },
+   {
+    "bid_id": "BID-007",
+    "event_id": "EV-007",
+    "offered_kw": 85
+   },
+   {
+    "bid_id": "BID-008",
+    "event_id": "EV-008",
+    "offered_kw": 90
+   },
+   {
+    "bid_id": "BID-009",
+    "event_id": "EV-009",
+    "offered_kw": 95
+   },
+   {
+    "bid_id": "BID-010",
+    "event_id": "EV-010",
+    "offered_kw": 100
+   },
+   {
+    "bid_id": "BID-011",
+    "event_id": "EV-011",
+    "offered_kw": 105
+   },
+   {
+    "bid_id": "BID-012",
+    "event_id": "EV-012",
+    "offered_kw": 110
+   },
+   {
+    "bid_id": "BID-013",
+    "event_id": "EV-001",
+    "offered_kw": 115
+   },
+   {
+    "bid_id": "BID-014",
+    "event_id": "EV-002",
+    "offered_kw": 120
+   },
+   {
+    "bid_id": "BID-015",
+    "event_id": "EV-003",
+    "offered_kw": 125
+   },
+   {
+    "bid_id": "BID-016",
+    "event_id": "EV-004",
+    "offered_kw": 130
+   }
+  ],
+  "t_event": [
+   {
+    "deadline_min": 60,
+    "event_id": "EV-001",
+    "state": "accepted"
+   },
+   {
+    "deadline_min": 120,
+    "event_id": "EV-002",
+    "state": "dispatched"
+   },
+   {
+    "deadline_min": 180,
+    "event_id": "EV-003",
+    "state": "evaluated"
+   },
+   {
+    "deadline_min": 240,
+    "event_id": "EV-004",
+    "state": "invited"
+   },
+   {
+    "deadline_min": 300,
+    "event_id": "EV-005",
+    "state": "accepted"
+   },
+   {
+    "deadline_min": 360,
+    "event_id": "EV-006",
+    "state": "dispatched"
+   },
+   {
+    "deadline_min": 420,
+    "event_id": "EV-007",
+    "state": "evaluated"
+   },
+   {
+    "deadline_min": 480,
+    "event_id": "EV-008",
+    "state": "invited"
+   },
+   {
+    "deadline_min": 540,
+    "event_id": "EV-009",
+    "state": "accepted"
+   },
+   {
+    "deadline_min": 600,
+    "event_id": "EV-010",
+    "state": "dispatched"
+   },
+   {
+    "deadline_min": 660,
+    "event_id": "EV-011",
+    "state": "evaluated"
+   },
+   {
+    "deadline_min": 720,
+    "event_id": "EV-012",
+    "state": "invited"
+   }
+  ],
+  "t_meter": [
+   {
+    "kw": 92.0,
+    "meter_id": "MTR-001",
+    "slot": 0
+   },
+   {
+    "kw": 92.5,
+    "meter_id": "MTR-001",
+    "slot": 1
+   },
+   {
+    "kw": 93.0,
+    "meter_id": "MTR-001",
+    "slot": 2
+   },
+   {
+    "kw": 93.5,
+    "meter_id": "MTR-001",
+    "slot": 3
+   },
+   {
+    "kw": 94.0,
+    "meter_id": "MTR-001",
+    "slot": 4
+   },
+   {
+    "kw": 94.5,
+    "meter_id": "MTR-001",
+    "slot": 5
+   },
+   {
+    "kw": 95.0,
+    "meter_id": "MTR-001",
+    "slot": 6
+   },
+   {
+    "kw": 95.5,
+    "meter_id": "MTR-001",
+    "slot": 7
+   },
+   {
+    "kw": 96.0,
+    "meter_id": "MTR-001",
+    "slot": 8
+   },
+   {
+    "kw": 96.5,
+    "meter_id": "MTR-001",
+    "slot": 9
+   },
+   {
+    "kw": 97.0,
+    "meter_id": "MTR-001",
+    "slot": 10
+   },
+   {
+    "kw": 97.5,
+    "meter_id": "MTR-001",
+    "slot": 11
+   },
+   {
+    "kw": 98.0,
+    "meter_id": "MTR-001",
+    "slot": 12
+   },
+   {
+    "kw": 98.5,
+    "meter_id": "MTR-001",
+    "slot": 13
+   },
+   {
+    "kw": 99.0,
+    "meter_id": "MTR-001",
+    "slot": 14
+   },
+   {
+    "kw": 99.5,
+    "meter_id": "MTR-001",
+    "slot": 15
+   },
+   {
+    "kw": 100.0,
+    "meter_id": "MTR-001",
+    "slot": 16
+   },
+   {
+    "kw": 100.5,
+    "meter_id": "MTR-001",
+    "slot": 17
+   },
+   {
+    "kw": 101.0,
+    "meter_id": "MTR-001",
+    "slot": 18
+   },
+   {
+    "kw": 101.5,
+    "meter_id": "MTR-001",
+    "slot": 19
+   },
+   {
+    "kw": 102.0,
+    "meter_id": "MTR-001",
+    "slot": 20
+   },
+   {
+    "kw": 102.5,
+    "meter_id": "MTR-001",
+    "slot": 21
+   },
+   {
+    "kw": 103.0,
+    "meter_id": "MTR-001",
+    "slot": 22
+   },
+   {
+    "kw": 103.5,
+    "meter_id": "MTR-001",
+    "slot": 23
+   },
+   {
+    "kw": 92.0,
+    "meter_id": "MTR-001",
+    "slot": 24
+   },
+   {
+    "kw": 92.5,
+    "meter_id": "MTR-001",
+    "slot": 25
+   },
+   {
+    "kw": 93.0,
+    "meter_id": "MTR-001",
+    "slot": 26
+   },
+   {
+    "kw": 93.5,
+    "meter_id": "MTR-001",
+    "slot": 27
+   },
+   {
+    "kw": 94.0,
+    "meter_id": "MTR-001",
+    "slot": 28
+   },
+   {
+    "kw": 94.5,
+    "meter_id": "MTR-001",
+    "slot": 29
+   },
+   {
+    "kw": 95.0,
+    "meter_id": "MTR-001",
+    "slot": 30
+   },
+   {
+    "kw": 95.5,
+    "meter_id": "MTR-001",
+    "slot": 31
+   },
+   {
+    "kw": 96.0,
+    "meter_id": "MTR-001",
+    "slot": 32
+   },
+   {
+    "kw": 96.5,
+    "meter_id": "MTR-001",
+    "slot": 33
+   },
+   {
+    "kw": 97.0,
+    "meter_id": "MTR-001",
+    "slot": 34
+   },
+   {
+    "kw": 97.5,
+    "meter_id": "MTR-001",
+    "slot": 35
+   },
+   {
+    "kw": 98.0,
+    "meter_id": "MTR-001",
+    "slot": 36
+   },
+   {
+    "kw": 98.5,
+    "meter_id": "MTR-001",
+    "slot": 37
+   },
+   {
+    "kw": 99.0,
+    "meter_id": "MTR-001",
+    "slot": 38
+   },
+   {
+    "kw": 99.5,
+    "meter_id": "MTR-001",
+    "slot": 39
+   },
+   {
+    "kw": 100.0,
+    "meter_id": "MTR-001",
+    "slot": 40
+   },
+   {
+    "kw": 100.5,
+    "meter_id": "MTR-001",
+    "slot": 41
+   },
+   {
+    "kw": 101.0,
+    "meter_id": "MTR-001",
+    "slot": 42
+   },
+   {
+    "kw": 101.5,
+    "meter_id": "MTR-001",
+    "slot": 43
+   },
+   {
+    "kw": 102.0,
+    "meter_id": "MTR-001",
+    "slot": 44
+   },
+   {
+    "kw": 102.5,
+    "meter_id": "MTR-001",
+    "slot": 45
+   },
+   {
+    "kw": 103.0,
+    "meter_id": "MTR-001",
+    "slot": 46
+   },
+   {
+    "kw": 103.5,
+    "meter_id": "MTR-001",
+    "slot": 47
+   },
+   {
+    "kw": 92.0,
+    "meter_id": "MTR-001",
+    "slot": 48
+   },
+   {
+    "kw": 92.5,
+    "meter_id": "MTR-001",
+    "slot": 49
+   },
+   {
+    "kw": 93.0,
+    "meter_id": "MTR-001",
+    "slot": 50
+   },
+   {
+    "kw": 93.5,
+    "meter_id": "MTR-001",
+    "slot": 51
+   },
+   {
+    "kw": 94.0,
+    "meter_id": "MTR-001",
+    "slot": 52
+   },
+   {
+    "kw": 94.5,
+    "meter_id": "MTR-001",
+    "slot": 53
+   },
+   {
+    "kw": 95.0,
+    "meter_id": "MTR-001",
+    "slot": 54
+   },
+   {
+    "kw": 95.5,
+    "meter_id": "MTR-001",
+    "slot": 55
+   },
+   {
+    "kw": 96.0,
+    "meter_id": "MTR-001",
+    "slot": 56
+   },
+   {
+    "kw": 96.5,
+    "meter_id": "MTR-001",
+    "slot": 57
+   },
+   {
+    "kw": 97.0,
+    "meter_id": "MTR-001",
+    "slot": 58
+   },
+   {
+    "kw": 97.5,
+    "meter_id": "MTR-001",
+    "slot": 59
+   },
+   {
+    "kw": 98.0,
+    "meter_id": "MTR-001",
+    "slot": 60
+   },
+   {
+    "kw": 98.5,
+    "meter_id": "MTR-001",
+    "slot": 61
+   },
+   {
+    "kw": 99.0,
+    "meter_id": "MTR-001",
+    "slot": 62
+   },
+   {
+    "kw": 99.5,
+    "meter_id": "MTR-001",
+    "slot": 63
+   },
+   {
+    "kw": 100.0,
+    "meter_id": "MTR-001",
+    "slot": 64
+   },
+   {
+    "kw": 100.5,
+    "meter_id": "MTR-001",
+    "slot": 65
+   },
+   {
+    "kw": 101.0,
+    "meter_id": "MTR-001",
+    "slot": 66
+   },
+   {
+    "kw": 101.5,
+    "meter_id": "MTR-001",
+    "slot": 67
+   },
+   {
+    "kw": 102.0,
+    "meter_id": "MTR-001",
+    "slot": 68
+   },
+   {
+    "kw": 102.5,
+    "meter_id": "MTR-001",
+    "slot": 69
+   },
+   {
+    "kw": 103.0,
+    "meter_id": "MTR-001",
+    "slot": 70
+   },
+   {
+    "kw": 103.5,
+    "meter_id": "MTR-001",
+    "slot": 71
+   },
+   {
+    "kw": 92.0,
+    "meter_id": "MTR-001",
+    "slot": 72
+   },
+   {
+    "kw": 92.5,
+    "meter_id": "MTR-001",
+    "slot": 73
+   },
+   {
+    "kw": 93.0,
+    "meter_id": "MTR-001",
+    "slot": 74
+   },
+   {
+    "kw": 93.5,
+    "meter_id": "MTR-001",
+    "slot": 75
+   },
+   {
+    "kw": 94.0,
+    "meter_id": "MTR-001",
+    "slot": 76
+   },
+   {
+    "kw": 94.5,
+    "meter_id": "MTR-001",
+    "slot": 77
+   },
+   {
+    "kw": 95.0,
+    "meter_id": "MTR-001",
+    "slot": 78
+   },
+   {
+    "kw": 95.5,
+    "meter_id": "MTR-001",
+    "slot": 79
+   },
+   {
+    "kw": 96.0,
+    "meter_id": "MTR-001",
+    "slot": 80
+   },
+   {
+    "kw": 96.5,
+    "meter_id": "MTR-001",
+    "slot": 81
+   },
+   {
+    "kw": 97.0,
+    "meter_id": "MTR-001",
+    "slot": 82
+   },
+   {
+    "kw": 97.5,
+    "meter_id": "MTR-001",
+    "slot": 83
+   },
+   {
+    "kw": 98.0,
+    "meter_id": "MTR-001",
+    "slot": 84
+   },
+   {
+    "kw": 98.5,
+    "meter_id": "MTR-001",
+    "slot": 85
+   },
+   {
+    "kw": 99.0,
+    "meter_id": "MTR-001",
+    "slot": 86
+   },
+   {
+    "kw": 99.5,
+    "meter_id": "MTR-001",
+    "slot": 87
+   },
+   {
+    "kw": 100.0,
+    "meter_id": "MTR-001",
+    "slot": 88
+   },
+   {
+    "kw": 100.5,
+    "meter_id": "MTR-001",
+    "slot": 89
+   },
+   {
+    "kw": 101.0,
+    "meter_id": "MTR-001",
+    "slot": 90
+   },
+   {
+    "kw": 101.5,
+    "meter_id": "MTR-001",
+    "slot": 91
+   },
+   {
+    "kw": 102.0,
+    "meter_id": "MTR-001",
+    "slot": 92
+   },
+   {
+    "kw": 102.5,
+    "meter_id": "MTR-001",
+    "slot": 93
+   },
+   {
+    "kw": 103.0,
+    "meter_id": "MTR-001",
+    "slot": 94
+   },
+   {
+    "kw": 103.5,
+    "meter_id": "MTR-001",
+    "slot": 95
+   }
+  ],
+  "t_settle": [
+   {
+    "amount_cents": 10137,
+    "event_id": "EV-001",
+    "settle_id": "SET-001"
+   },
+   {
+    "amount_cents": 10274,
+    "event_id": "EV-002",
+    "settle_id": "SET-002"
+   },
+   {
+    "amount_cents": 10411,
+    "event_id": "EV-003",
+    "settle_id": "SET-003"
+   },
+   {
+    "amount_cents": 10548,
+    "event_id": "EV-004",
+    "settle_id": "SET-004"
+   },
+   {
+    "amount_cents": 10685,
+    "event_id": "EV-005",
+    "settle_id": "SET-005"
+   },
+   {
+    "amount_cents": 10822,
+    "event_id": "EV-006",
+    "settle_id": "SET-006"
+   },
+   {
+    "amount_cents": 10959,
+    "event_id": "EV-007",
+    "settle_id": "SET-007"
+   },
+   {
+    "amount_cents": 11096,
+    "event_id": "EV-008",
+    "settle_id": "SET-008"
+   },
+   {
+    "amount_cents": 11233,
+    "event_id": "EV-009",
+    "settle_id": "SET-009"
+   },
+   {
+    "amount_cents": 11370,
+    "event_id": "EV-010",
+    "settle_id": "SET-010"
+   },
+   {
+    "amount_cents": 11507,
+    "event_id": "EV-011",
+    "settle_id": "SET-011"
+   },
+   {
+    "amount_cents": 11644,
+    "event_id": "EV-012",
+    "settle_id": "SET-012"
+   },
+   {
+    "amount_cents": 11781,
+    "event_id": "EV-001",
+    "settle_id": "SET-013"
+   },
+   {
+    "amount_cents": 11918,
+    "event_id": "EV-002",
+    "settle_id": "SET-014"
+   },
+   {
+    "amount_cents": 12055,
+    "event_id": "EV-003",
+    "settle_id": "SET-015"
+   },
+   {
+    "amount_cents": 12192,
+    "event_id": "EV-004",
+    "settle_id": "SET-016"
+   },
+   {
+    "amount_cents": 12329,
+    "event_id": "EV-005",
+    "settle_id": "SET-017"
+   },
+   {
+    "amount_cents": 12466,
+    "event_id": "EV-006",
+    "settle_id": "SET-018"
+   },
+   {
+    "amount_cents": 12603,
+    "event_id": "EV-007",
+    "settle_id": "SET-019"
+   },
+   {
+    "amount_cents": 12740,
+    "event_id": "EV-008",
+    "settle_id": "SET-020"
+   }
+  ]
+ }
+}

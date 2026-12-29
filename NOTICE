@@ -1,0 +1,10 @@
+AmpCrew synthetic benchmark environment
+Copyright 2026 AlpineForge
+
+This repository is original work released under the Apache License, Version 2.0 (see LICENSE).
+All accounts, meters, assets, events, bids, settlements and curves are fictional synthetic fixtures
+generated deterministically from seed 20261229; they are not derived from real energy systems,
+production records, credentials or personal data.
+
+Third-party components bundled in or used by the container image are listed in THIRD_PARTY.md and
+licenses/sbom.json; they remain under their own licenses and are not relicensed by this repository.

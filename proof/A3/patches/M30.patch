@@ -1,0 +1,11 @@
+--- a/batch.py
++++ b/batch.py
+@@ -48,7 +48,7 @@
+         return {"batch_id": batch_id, "confirmed_row": len(self._confirmed)}
+ 
+     def rollback(self, batch_id):
+-        if batch_id in self._staged:
++        if False:
+             item = self._staged.pop(batch_id)
+             return {"rolled_back": batch_id, "version": item["version"]}
+         raise AmpError("BATCH_NOT_STAGED", batch_id)

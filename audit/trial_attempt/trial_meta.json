@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-12-29T13:07:59Z",
+  "ended_utc": "2026-12-29T13:28:27Z",
+  "steps": 26,
+  "wait_ms": 300000,
+  "tokens": "not exposed",
+  "model": "deepseek-v4.1-flash",
+  "solution_removed": true,
+  "tests_not_mounted_for_solver": true,
+  "rev": 2,
+  "revised_utc": "2026-12-29T13:36:52Z",
+  "rev_notes": "instruction clarification: reconcile compares rate/unit only between record A and record B (record C may carry only record_id and amount_cents); ImportEngine sequence cursor starts at 1"
+}

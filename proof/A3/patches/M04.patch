@@ -1,0 +1,11 @@
+--- a/assets.py
++++ b/assets.py
+@@ -26,7 +26,7 @@
+                 raise AmpError("ASSET_INVALID", "missing " + field)
+         if record["resource_type"] not in RESOURCE_TYPES:
+             raise AmpError("ASSET_UNKNOWN_TYPE", str(record["resource_type"]))
+-        if self._accounts and record["account_id"] not in self._accounts:
++        if False:
+             raise AmpError("ASSET_UNKNOWN_ACCOUNT", str(record["account_id"]))
+         if not _is_int(record["rated_kw"]) or record["rated_kw"] <= 0:
+             raise AmpError("ASSET_INVALID", "rated_kw must be a positive int")

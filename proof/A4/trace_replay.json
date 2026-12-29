@@ -1,0 +1,47 @@
+{
+ "all_exit_zero": true,
+ "first_pass_hashes": {
+  "aggregate": "1caf6e5a577e5b85696055b8b3ff6ef8de2a5ce56e1f5f8c2a78e4a3ddb1c69c",
+  "asset": "dfa988579a9cddc1d1d08c7e61d7c4a78389472994509560c93281eefe387669",
+  "audit": "800d85e5d968e00dbf06f6961896253477c337a1353c068e19cd13f64511614e",
+  "baseline": "fa38815af6f40c1a13b428e9b24893e384b039228450a912f7776ce1e9ab4459",
+  "cutover": "5b9825b6f2125ac2ed27f5c4c67ce14c0a3c92916d7c3fa579c2861eba962d6c",
+  "events": "3aff393a7bb80b0fa1a498f7b6244815804fa69368bc5fba4b1d866dd5cac561",
+  "legacy-freeze": "a58018ac7029cced8d43a96517184ce73f7fb8a57f49a142aa0d1755298f1d4f",
+  "metering": "a7ea6c93e2625b103477cc4fb424ac04bad70d842be5f4a4b02a0e7013acfac3",
+  "settle": "20bf9d9fd698aed20b30c2d5df6251985407cc5d51640b84b63fa591fa52a8e7",
+  "verify": "f0c0f6b161a3b68b9f1eec253404df47d9b8bb40b7556f4f0a5928a6f6fab20c"
+ },
+ "gate": "A4-trace",
+ "ok": true,
+ "order": [
+  "legacy-freeze",
+  "asset",
+  "metering",
+  "baseline",
+  "events",
+  "aggregate",
+  "verify",
+  "settle",
+  "audit",
+  "cutover"
+ ],
+ "records_path": "plan/trace.jsonl",
+ "replay_equals": true,
+ "second_pass_hashes": {
+  "aggregate": "1caf6e5a577e5b85696055b8b3ff6ef8de2a5ce56e1f5f8c2a78e4a3ddb1c69c",
+  "asset": "dfa988579a9cddc1d1d08c7e61d7c4a78389472994509560c93281eefe387669",
+  "audit": "800d85e5d968e00dbf06f6961896253477c337a1353c068e19cd13f64511614e",
+  "baseline": "fa38815af6f40c1a13b428e9b24893e384b039228450a912f7776ce1e9ab4459",
+  "cutover": "5b9825b6f2125ac2ed27f5c4c67ce14c0a3c92916d7c3fa579c2861eba962d6c",
+  "events": "3aff393a7bb80b0fa1a498f7b6244815804fa69368bc5fba4b1d866dd5cac561",
+  "legacy-freeze": "a58018ac7029cced8d43a96517184ce73f7fb8a57f49a142aa0d1755298f1d4f",
+  "metering": "a7ea6c93e2625b103477cc4fb424ac04bad70d842be5f4a4b02a0e7013acfac3",
+  "settle": "20bf9d9fd698aed20b30c2d5df6251985407cc5d51640b84b63fa591fa52a8e7",
+  "verify": "f0c0f6b161a3b68b9f1eec253404df47d9b8bb40b7556f4f0a5928a6f6fab20c"
+ },
+ "steps": 10,
+ "tokens_per_step": 0,
+ "wait_ms_total_first": 2488.32,
+ "wait_ms_total_second": 24745.2
+}

@@ -1,0 +1,12 @@
+--- a/metering.py
++++ b/metering.py
+@@ -59,8 +59,7 @@
+         elif right is None:
+             slots[i] = float(slots[left])
+         else:
+-            frac = (i - left) / float(right - left)
+-            slots[i] = round(slots[left] + (slots[right] - slots[left]) * frac, 1)
++            slots[i] = float(slots[left])
+         filled += 1
+         ledger.append({"slot": i, "action": "fill", "reason": "missing", "value": slots[i]})
+     aligned = [{"slot": i, "kw": round(float(slots[i]), 1)} for i in range(SLOTS_PER_DAY)]

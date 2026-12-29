@@ -1,0 +1,35 @@
+mutant	suite	file	status	exit_code	elapsed_sec	note
+M01	Suite01Asset	assets.py	caught	1	1.9708	duplicate version check removed
+M02	Suite01Asset	assets.py	caught	1	1.6603	version gap check removed
+M03	Suite01Asset	assets.py	caught	1	1.4004	unknown resource type check removed
+M04	Suite01Asset	assets.py	caught	1	1.4409	unknown account check removed
+M05	Suite02Metering	metering.py	caught	1	1.0443	slot divisor changed from 15 to 10
+M06	Suite02Metering	metering.py	caught	1	1.1989	out-of-range guard disabled
+M07	Suite02Metering	metering.py	caught	1	1.3789	linear interpolation degenerates to left edge
+M08	Suite02Metering	metering.py	caught	1	1.4679	conflict slot keeps conflicting value instead of invalidating
+M09	Suite03Baseline	baseline.py	caught	1	0.4508	slot count constant off by one
+M10	Suite03Baseline	baseline.py	caught	1	0.442	confidence band lower bound becomes upper bound
+M11	Suite03Baseline	baseline.py	caught	1	1.1271	baseline version numbering starts at zero
+M12	Suite03Baseline	baseline.py	caught	1	1.431	unknown baseline method accepted
+M13	Suite04Events	events.py	caught	1	1.2006	illegal state transition allowed
+M14	Suite04Events	events.py	caught	1	1.134	duplicate event accepted
+M15	Suite04Events	events.py	caught	1	9.9659	expire_due never voids overdue events
+M16	Suite05Bids	bids.py	caught	1	4.0214	tier gap check removed
+M17	Suite05Bids	bids.py	caught	1	1.4613	tiered price charges the whole tier regardless of usage
+M18	Suite05Bids	bids.py	caught	1	1.8743	minimum response penalty never applied
+M19	Suite06Aggregate	aggregate.py	caught	1	1.3565	region capacity limit ignored
+M20	Suite06Aggregate	aggregate.py	caught	1	16.0744	feeder capacity deduction skipped
+M21	Suite06Aggregate	aggregate.py	caught	1	4.2805	layered dispatch drops the layer-2 remainder
+M22	Suite07Verify	verify.py	caught	1	0.6845	response amount sign inverted
+M23	Suite07Verify	verify.py	caught	1	1.9917	assessment deduction ignored
+M24	Suite07Verify	verify.py	caught	1	0.8121	per-slot kWh conversion dropped
+M25	Suite08Recon	recon.py	caught	1	0.8552	amount spread comparison disabled
+M26	Suite08Recon	recon.py	caught	1	0.5656	trial balance overwrites instead of counting
+M27	Suite08Recon	recon.py	caught	1	0.6901	checked count reports diff count instead of compared rows
+M28	Suite09Batch	batch.py	caught	1	0.6858	idempotent replay rejected as conflict
+M29	Suite09Batch	batch.py	caught	1	0.6733	sequence gap check removed
+M30	Suite09Batch	batch.py	caught	1	0.647	rollback before confirm no longer works
+M31	Suite10Migration	migration.py	caught	1	0.5803	unknown table guard removed
+M32	Suite10Migration	migration.py	caught	1	0.7484	column names not camelCased
+M33	Suite10Migration	migration.py	caught	1	0.7468	dual-run count mismatch no longer reported
+M34	Suite10Migration	migration.py	caught	1	0.7221	plan total_rows always zero

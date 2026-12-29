@@ -1,0 +1,1 @@
+TRIAL_OK runs=1 probes=10 blocked=10 leak=0 sealed=1

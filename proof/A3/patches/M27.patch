@@ -1,0 +1,11 @@
+--- a/recon.py
++++ b/recon.py
+@@ -28,7 +28,7 @@
+             diffs.append({"record_id": key, "kind": "rate_mismatch", "detail": "rate differs"})
+         if ra.get("unit") != rb.get("unit"):
+             diffs.append({"record_id": key, "kind": "unit_mismatch", "detail": "unit differs"})
+-    return {"diffs": diffs, "checked": len(keys), "ok": len(diffs) == 0}
++    return {"diffs": diffs, "checked": len(diffs), "ok": len(diffs) == 0}
+ 
+ 
+ def trial_balance(diffs):

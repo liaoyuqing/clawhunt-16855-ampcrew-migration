@@ -1,0 +1,11 @@
+--- a/verify.py
++++ b/verify.py
+@@ -12,7 +12,7 @@
+ def settlement_amount(response_kwh, price_cents_per_kwh, assessment_cents=0):
+     """Subsidy = response_kwh * price - assessment, never negative."""
+     gross = response_kwh * price_cents_per_kwh
+-    net = gross - assessment_cents
++    net = gross
+     return {"gross_cents": round(gross, 2), "assessment_cents": round(assessment_cents, 2),
+             "subsidy_cents": round(max(0.0, net), 2)}
+ 

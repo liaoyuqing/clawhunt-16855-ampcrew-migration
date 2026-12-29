@@ -1,0 +1,11 @@
+--- a/bids.py
++++ b/bids.py
+@@ -28,7 +28,7 @@
+         lo, hi, price = tier.get("from_kw"), tier.get("to_kw"), tier.get("price_cents_per_kwh")
+         if not isinstance(lo, int) or not isinstance(hi, int) or not _is_num(price):
+             raise AmpError("BID_TIER_INVALID", str(tier))
+-        if lo != cursor:
++        if False:
+             raise AmpError("BID_TIER_GAP", "%s:%s" % (lo, cursor))
+         if hi <= lo:
+             raise AmpError("BID_TIER_INVALID", "to_kw must exceed from_kw")

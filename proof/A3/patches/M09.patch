@@ -1,0 +1,11 @@
+--- a/baseline.py
++++ b/baseline.py
+@@ -4,7 +4,7 @@
+ from . import AmpError
+ from .common import canonical_hash
+ 
+-SLOTS = 96
++SLOTS = 95
+ 
+ 
+ def _is_weekend(weekday):

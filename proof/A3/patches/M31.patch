@@ -1,0 +1,11 @@
+--- a/migration.py
++++ b/migration.py
+@@ -18,7 +18,7 @@
+ 
+ 
+ def map_table(table_name):
+-    if table_name not in TABLE_MAP:
++    if False:
+         raise AmpError("MIG_UNKNOWN_TABLE", str(table_name))
+     return TABLE_MAP[table_name]
+ 

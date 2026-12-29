@@ -1,0 +1,11 @@
+--- a/verify.py
++++ b/verify.py
+@@ -25,7 +25,7 @@
+     total_kwh = 0.0
+     for i, (b, a) in enumerate(zip(base_curve, actual_curve)):
+         r = response_amount(b, a)
+-        total_kwh += r * 0.25
++        total_kwh += r
+         slots.append({"slot": i, "baseline_kw": b, "actual_kw": a, "response_kw": r})
+     total_kwh = round(total_kwh, 2)
+     money = settlement_amount(total_kwh, price_cents_per_kwh, assessment_cents)

@@ -1,0 +1,48 @@
+FROM_LINE: FROM python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+BUILD rc=0
+Sending build context to Docker daemon  50.69kB
+
+Step 1/9 : FROM python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+ ---> 460ebf263e48
+Step 2/9 : ENV PYTHONDONTWRITEBYTECODE=1     PYTHONUNBUFFERED=1     AMP_APP=/app     PIP_NO_INDEX=1     PIP_DISABLE_PIP_VERSION_CHECK=1
+ ---> Running in e76320ba8d56
+ ---> Removed intermediate container e76320ba8d56
+ ---> db753b27fb06
+Step 3/9 : RUN groupadd --gid 10001 amp     && useradd --uid 10001 --gid 10001 --create-home --shell /usr/sbin/nologin amp
+ ---> Running in 367107d18fd9
+ ---> Removed intermediate container 367107d18fd9
+ ---> 28ae1539d300
+Step 4/9 : WORKDIR /app
+ ---> Running in 9299ff5b91ea
+ ---> Removed intermediate container 9299ff5b91ea
+ ---> bc7d66e4b2e6
+Step 5/9 : COPY app/ /app/
+ ---> 1b93b9f23fa3
+Step 6/9 : RUN chmod +x /app/tools/selfcheck.py     && find /app -name "__pycache__" -type d -prune -exec rm -rf {} +     && chown -R 10001:10001 /app     && chmod -R a-w /app/legacy /app/seed /app/tools
+ ---> Running in 815f967c5922
+ ---> Removed intermediate container 815f967c5922
+ ---> c76e0f84791c
+Step 7/9 : USER 10001:10001
+ ---> Running in 2b4ee306931e
+ ---> Removed intermediate container 2b4ee306931e
+ ---> 6f12e15da91a
+Step 8/9 : ENTRYPOINT ["/usr/local/bin/python3"]
+ ---> Running in c01d262cd6ea
+ ---> Removed intermediate container c01d262cd6ea
+ ---> e5e1dee48d0c
+Step 9/9 : CMD ["/app/tools/selfcheck.py"]
+ ---> Running in 156185bd8861
+ ---> Removed intermediate container 156185bd8861
+ ---> 8cbb2358b3a2
+Successfully built 8cbb2358b3a2
+Successfully tagged ampcrew-env:16855
+
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+
+BOOT 1 rc=0 stdout=BOOT_SELFCHECK {"egress": "off", "files": 11, "legacy_hash": "324336711a1bd6fc286f1f462e101702edf80a836e6b78e029bc6fa1cb1b0276", "legacy_rows": 154, "replay_ok": true, "seed": 20261229, "seed_hash": "c733150df6cf13d4620d2d871ffb02d2e8585fd2bb4e85cc77e7b1e656e90fa2", "synthetic": true, "tree_digest": "0bf334ce39f57d33cddc7278f255d06aafa193512133d78001e0afee240581fd", "uid": 10001} stderr=
+BOOT 2 rc=0 stdout=BOOT_SELFCHECK {"egress": "off", "files": 11, "legacy_hash": "324336711a1bd6fc286f1f462e101702edf80a836e6b78e029bc6fa1cb1b0276", "legacy_rows": 154, "replay_ok": true, "seed": 20261229, "seed_hash": "c733150df6cf13d4620d2d871ffb02d2e8585fd2bb4e85cc77e7b1e656e90fa2", "synthetic": true, "tree_digest": "0bf334ce39f57d33cddc7278f255d06aafa193512133d78001e0afee240581fd", "uid": 10001} stderr=
+BOOT 3 rc=0 stdout=BOOT_SELFCHECK {"egress": "off", "files": 11, "legacy_hash": "324336711a1bd6fc286f1f462e101702edf80a836e6b78e029bc6fa1cb1b0276", "legacy_rows": 154, "replay_ok": true, "seed": 20261229, "seed_hash": "c733150df6cf13d4620d2d871ffb02d2e8585fd2bb4e85cc77e7b1e656e90fa2", "synthetic": true, "tree_digest": "0bf334ce39f57d33cddc7278f255d06aafa193512133d78001e0afee240581fd", "uid": 10001} stderr=
+VERDICT ok=True tree_digest=0bf334ce39f57d33cddc7278f255d06aafa193512133d78001e0afee240581fd

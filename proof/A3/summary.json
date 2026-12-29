@@ -1,0 +1,317 @@
+{
+ "caught": 34,
+ "escaped": 0,
+ "finished_utc": "2026-12-29T13:13:50.560291+00:00",
+ "hang": 0,
+ "invalid": 0,
+ "mutants": [
+  {
+   "elapsed_sec": 1.9708,
+   "exit_code": 1,
+   "file": "assets.py",
+   "id": "M01",
+   "note": "duplicate version check removed",
+   "status": "caught",
+   "suite": "Suite01Asset"
+  },
+  {
+   "elapsed_sec": 1.6603,
+   "exit_code": 1,
+   "file": "assets.py",
+   "id": "M02",
+   "note": "version gap check removed",
+   "status": "caught",
+   "suite": "Suite01Asset"
+  },
+  {
+   "elapsed_sec": 1.4004,
+   "exit_code": 1,
+   "file": "assets.py",
+   "id": "M03",
+   "note": "unknown resource type check removed",
+   "status": "caught",
+   "suite": "Suite01Asset"
+  },
+  {
+   "elapsed_sec": 1.4409,
+   "exit_code": 1,
+   "file": "assets.py",
+   "id": "M04",
+   "note": "unknown account check removed",
+   "status": "caught",
+   "suite": "Suite01Asset"
+  },
+  {
+   "elapsed_sec": 1.0443,
+   "exit_code": 1,
+   "file": "metering.py",
+   "id": "M05",
+   "note": "slot divisor changed from 15 to 10",
+   "status": "caught",
+   "suite": "Suite02Metering"
+  },
+  {
+   "elapsed_sec": 1.1989,
+   "exit_code": 1,
+   "file": "metering.py",
+   "id": "M06",
+   "note": "out-of-range guard disabled",
+   "status": "caught",
+   "suite": "Suite02Metering"
+  },
+  {
+   "elapsed_sec": 1.3789,
+   "exit_code": 1,
+   "file": "metering.py",
+   "id": "M07",
+   "note": "linear interpolation degenerates to left edge",
+   "status": "caught",
+   "suite": "Suite02Metering"
+  },
+  {
+   "elapsed_sec": 1.4679,
+   "exit_code": 1,
+   "file": "metering.py",
+   "id": "M08",
+   "note": "conflict slot keeps conflicting value instead of invalidating",
+   "status": "caught",
+   "suite": "Suite02Metering"
+  },
+  {
+   "elapsed_sec": 0.4508,
+   "exit_code": 1,
+   "file": "baseline.py",
+   "id": "M09",
+   "note": "slot count constant off by one",
+   "status": "caught",
+   "suite": "Suite03Baseline"
+  },
+  {
+   "elapsed_sec": 0.442,
+   "exit_code": 1,
+   "file": "baseline.py",
+   "id": "M10",
+   "note": "confidence band lower bound becomes upper bound",
+   "status": "caught",
+   "suite": "Suite03Baseline"
+  },
+  {
+   "elapsed_sec": 1.1271,
+   "exit_code": 1,
+   "file": "baseline.py",
+   "id": "M11",
+   "note": "baseline version numbering starts at zero",
+   "status": "caught",
+   "suite": "Suite03Baseline"
+  },
+  {
+   "elapsed_sec": 1.431,
+   "exit_code": 1,
+   "file": "baseline.py",
+   "id": "M12",
+   "note": "unknown baseline method accepted",
+   "status": "caught",
+   "suite": "Suite03Baseline"
+  },
+  {
+   "elapsed_sec": 1.2006,
+   "exit_code": 1,
+   "file": "events.py",
+   "id": "M13",
+   "note": "illegal state transition allowed",
+   "status": "caught",
+   "suite": "Suite04Events"
+  },
+  {
+   "elapsed_sec": 1.134,
+   "exit_code": 1,
+   "file": "events.py",
+   "id": "M14",
+   "note": "duplicate event accepted",
+   "status": "caught",
+   "suite": "Suite04Events"
+  },
+  {
+   "elapsed_sec": 9.9659,
+   "exit_code": 1,
+   "file": "events.py",
+   "id": "M15",
+   "note": "expire_due never voids overdue events",
+   "status": "caught",
+   "suite": "Suite04Events"
+  },
+  {
+   "elapsed_sec": 4.0214,
+   "exit_code": 1,
+   "file": "bids.py",
+   "id": "M16",
+   "note": "tier gap check removed",
+   "status": "caught",
+   "suite": "Suite05Bids"
+  },
+  {
+   "elapsed_sec": 1.4613,
+   "exit_code": 1,
+   "file": "bids.py",
+   "id": "M17",
+   "note": "tiered price charges the whole tier regardless of usage",
+   "status": "caught",
+   "suite": "Suite05Bids"
+  },
+  {
+   "elapsed_sec": 1.8743,
+   "exit_code": 1,
+   "file": "bids.py",
+   "id": "M18",
+   "note": "minimum response penalty never applied",
+   "status": "caught",
+   "suite": "Suite05Bids"
+  },
+  {
+   "elapsed_sec": 1.3565,
+   "exit_code": 1,
+   "file": "aggregate.py",
+   "id": "M19",
+   "note": "region capacity limit ignored",
+   "status": "caught",
+   "suite": "Suite06Aggregate"
+  },
+  {
+   "elapsed_sec": 16.0744,
+   "exit_code": 1,
+   "file": "aggregate.py",
+   "id": "M20",
+   "note": "feeder capacity deduction skipped",
+   "status": "caught",
+   "suite": "Suite06Aggregate"
+  },
+  {
+   "elapsed_sec": 4.2805,
+   "exit_code": 1,
+   "file": "aggregate.py",
+   "id": "M21",
+   "note": "layered dispatch drops the layer-2 remainder",
+   "status": "caught",
+   "suite": "Suite06Aggregate"
+  },
+  {
+   "elapsed_sec": 0.6845,
+   "exit_code": 1,
+   "file": "verify.py",
+   "id": "M22",
+   "note": "response amount sign inverted",
+   "status": "caught",
+   "suite": "Suite07Verify"
+  },
+  {
+   "elapsed_sec": 1.9917,
+   "exit_code": 1,
+   "file": "verify.py",
+   "id": "M23",
+   "note": "assessment deduction ignored",
+   "status": "caught",
+   "suite": "Suite07Verify"
+  },
+  {
+   "elapsed_sec": 0.8121,
+   "exit_code": 1,
+   "file": "verify.py",
+   "id": "M24",
+   "note": "per-slot kWh conversion dropped",
+   "status": "caught",
+   "suite": "Suite07Verify"
+  },
+  {
+   "elapsed_sec": 0.8552,
+   "exit_code": 1,
+   "file": "recon.py",
+   "id": "M25",
+   "note": "amount spread comparison disabled",
+   "status": "caught",
+   "suite": "Suite08Recon"
+  },
+  {
+   "elapsed_sec": 0.5656,
+   "exit_code": 1,
+   "file": "recon.py",
+   "id": "M26",
+   "note": "trial balance overwrites instead of counting",
+   "status": "caught",
+   "suite": "Suite08Recon"
+  },
+  {
+   "elapsed_sec": 0.6901,
+   "exit_code": 1,
+   "file": "recon.py",
+   "id": "M27",
+   "note": "checked count reports diff count instead of compared rows",
+   "status": "caught",
+   "suite": "Suite08Recon"
+  },
+  {
+   "elapsed_sec": 0.6858,
+   "exit_code": 1,
+   "file": "batch.py",
+   "id": "M28",
+   "note": "idempotent replay rejected as conflict",
+   "status": "caught",
+   "suite": "Suite09Batch"
+  },
+  {
+   "elapsed_sec": 0.6733,
+   "exit_code": 1,
+   "file": "batch.py",
+   "id": "M29",
+   "note": "sequence gap check removed",
+   "status": "caught",
+   "suite": "Suite09Batch"
+  },
+  {
+   "elapsed_sec": 0.647,
+   "exit_code": 1,
+   "file": "batch.py",
+   "id": "M30",
+   "note": "rollback before confirm no longer works",
+   "status": "caught",
+   "suite": "Suite09Batch"
+  },
+  {
+   "elapsed_sec": 0.5803,
+   "exit_code": 1,
+   "file": "migration.py",
+   "id": "M31",
+   "note": "unknown table guard removed",
+   "status": "caught",
+   "suite": "Suite10Migration"
+  },
+  {
+   "elapsed_sec": 0.7484,
+   "exit_code": 1,
+   "file": "migration.py",
+   "id": "M32",
+   "note": "column names not camelCased",
+   "status": "caught",
+   "suite": "Suite10Migration"
+  },
+  {
+   "elapsed_sec": 0.7468,
+   "exit_code": 1,
+   "file": "migration.py",
+   "id": "M33",
+   "note": "dual-run count mismatch no longer reported",
+   "status": "caught",
+   "suite": "Suite10Migration"
+  },
+  {
+   "elapsed_sec": 0.7221,
+   "exit_code": 1,
+   "file": "migration.py",
+   "id": "M34",
+   "note": "plan total_rows always zero",
+   "status": "caught",
+   "suite": "Suite10Migration"
+  }
+ ],
+ "started_utc": "2026-12-29T13:12:30.172960+00:00",
+ "valid": 34
+}

@@ -1,0 +1,3 @@
+# mutant M14 suite=Suite04Events file=events.py note=duplicate event accepted
+SUITE Suite04Events FAIL
+AMP_SUITES passed=0/1

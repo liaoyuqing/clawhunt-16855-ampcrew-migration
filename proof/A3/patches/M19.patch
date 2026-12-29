@@ -1,0 +1,11 @@
+--- a/aggregate.py
++++ b/aggregate.py
+@@ -15,7 +15,7 @@
+     for region, items in by_region.items():
+         total = sum(u.get("available_kw", 0) for u in items)
+         limit = constraints.get("region_kw", {}).get(region)
+-        if limit is not None:
++        if False:
+             total = min(total, limit)
+         feeders = {}
+         for u in items:

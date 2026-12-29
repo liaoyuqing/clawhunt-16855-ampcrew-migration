@@ -1,0 +1,150 @@
+{
+ "nodes": [
+  {
+   "id": "legacy-freeze",
+   "station": "旧平台冻结",
+   "summary": "冻结旧能源调度系统快照：校验 legacy_dump 154 行、5 张表、结算合计 228770 分与 seed 20261229。",
+   "verify": "python3 amp/milestones/m01_legacy_freeze.py",
+   "pass_line": "M01_OK",
+   "evidence": "proof/A4/checks/m01_legacy_freeze.json"
+  },
+  {
+   "id": "asset",
+   "station": "资源档案",
+   "summary": "资源档案 AssetBook：户号/表号/光伏/储能/充电桩/可调负荷 8 资产、版本追加、冻结摘要。",
+   "verify": "python3 amp/milestones/m02_asset.py",
+   "pass_line": "M02_OK",
+   "evidence": "proof/A4/checks/m02_asset.json"
+  },
+  {
+   "id": "metering",
+   "station": "量测时标",
+   "summary": "15 分钟电表曲线 96 时标对齐：缺测线性补插、越界坏点剔除、留痕 ledger。",
+   "verify": "python3 amp/milestones/m03_metering.py",
+   "pass_line": "M03_OK",
+   "evidence": "proof/A4/checks/m03_metering.json"
+  },
+  {
+   "id": "baseline",
+   "station": "基线负荷",
+   "summary": "相似日+回归两法基线，分版置信带与 BaselineBook 版本发布。",
+   "verify": "python3 amp/milestones/m04_baseline.py",
+   "pass_line": "M04_OK",
+   "evidence": "proof/A4/checks/m04_baseline.json"
+  },
+  {
+   "id": "events",
+   "station": "需求响应事件",
+   "summary": "邀约→接受→调度→评价单向状态机，逾期作废留档；非法回退拦截。",
+   "verify": "python3 amp/milestones/m05_events.py",
+   "pass_line": "M05_OK",
+   "evidence": "proof/A4/checks/m05_events.json"
+  },
+  {
+   "id": "aggregate",
+   "station": "聚合调度",
+   "summary": "台区/馈线约束下可调容量与分层下发，联合区级限值。",
+   "verify": "python3 amp/milestones/m06_aggregate.py",
+   "pass_line": "M06_OK",
+   "evidence": "proof/A4/checks/m06_aggregate.json"
+  },
+  {
+   "id": "verify",
+   "station": "响应核验",
+   "summary": "响应量=基线−实绩，补贴=响应量×单价−考核，逐时计算。",
+   "verify": "python3 amp/milestones/m07_verify.py",
+   "pass_line": "M07_OK",
+   "evidence": "proof/A4/checks/m07_verify.json"
+  },
+  {
+   "id": "settle",
+   "station": "结算对账",
+   "summary": "量价费三单互核、差异挂账、按类计数。",
+   "verify": "python3 amp/milestones/m08_settle.py",
+   "pass_line": "M08_OK",
+   "evidence": "proof/A4/checks/m08_settle.json"
+  },
+  {
+   "id": "audit",
+   "station": "审计与幂等",
+   "summary": "批量导入幂等、序号单调防重放、确认前可回滚。",
+   "verify": "python3 amp/milestones/m09_audit.py",
+   "pass_line": "M09_OK",
+   "evidence": "proof/A4/checks/m09_audit.json"
+  },
+  {
+   "id": "cutover",
+   "station": "割接迁移",
+   "summary": "旧库→新库逐表迁移：映射、行数对账、双跑一致、旧库只读。",
+   "verify": "python3 amp/milestones/m10_cutover.py",
+   "pass_line": "M10_OK",
+   "evidence": "proof/A4/checks/m10_cutover.json"
+  }
+ ],
+ "edges": [
+  [
+   "legacy-freeze",
+   "asset"
+  ],
+  [
+   "legacy-freeze",
+   "metering"
+  ],
+  [
+   "asset",
+   "baseline"
+  ],
+  [
+   "metering",
+   "baseline"
+  ],
+  [
+   "baseline",
+   "events"
+  ],
+  [
+   "events",
+   "aggregate"
+  ],
+  [
+   "aggregate",
+   "verify"
+  ],
+  [
+   "verify",
+   "settle"
+  ],
+  [
+   "settle",
+   "audit"
+  ],
+  [
+   "audit",
+   "cutover"
+  ],
+  [
+   "asset",
+   "aggregate"
+  ],
+  [
+   "metering",
+   "verify"
+  ],
+  [
+   "baseline",
+   "settle"
+  ],
+  [
+   "events",
+   "cutover"
+  ],
+  [
+   "aggregate",
+   "cutover"
+  ],
+  [
+   "settle",
+   "cutover"
+  ]
+ ]
+}

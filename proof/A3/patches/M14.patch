@@ -1,0 +1,11 @@
+--- a/events.py
++++ b/events.py
+@@ -14,7 +14,7 @@
+         self._history = []
+ 
+     def create(self, event_id, deadline_min, offered_kw=0):
+-        if event_id in self._events:
++        if False:
+             raise AmpError("EVENT_DUPLICATE", event_id)
+         self._events[event_id] = {"event_id": event_id, "state": "invited",
+                                   "deadline_min": deadline_min, "offered_kw": offered_kw}

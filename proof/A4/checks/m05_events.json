@@ -1,0 +1,8 @@
+{
+ "illegal_blocked": true,
+ "ok": true,
+ "state_a": "evaluated",
+ "voided": [
+  "EV-B"
+ ]
+}

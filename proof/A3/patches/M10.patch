@@ -1,0 +1,11 @@
+--- a/baseline.py
++++ b/baseline.py
+@@ -18,7 +18,7 @@
+ 
+ 
+ def _band(values, spread):
+-    lower = [round(max(0.0, v - w), 1) for v, w in zip(values, spread)]
++    lower = [round(v + w, 1) for v, w in zip(values, spread)]
+     upper = [round(v + w, 1) for v, w in zip(values, spread)]
+     return lower, upper
+ 

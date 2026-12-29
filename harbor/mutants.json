@@ -1,0 +1,274 @@
+[
+ {
+  "id": "M01",
+  "suite": "Suite01Asset",
+  "file": "assets.py",
+  "note": "duplicate version check removed",
+  "old": "        if existing:\n            raise AmpError(\"ASSET_DUPLICATE\", \"%s:v%s\" % (asset_id, record[\"version\"]))",
+  "new": "        if False:\n            raise AmpError(\"ASSET_DUPLICATE\", \"%s:v%s\" % (asset_id, record[\"version\"]))"
+ },
+ {
+  "id": "M02",
+  "suite": "Suite01Asset",
+  "file": "assets.py",
+  "note": "version gap check removed",
+  "old": "        if record[\"version\"] != expected:\n            raise AmpError(\"ASSET_VERSION_GAP\", \"%s:v%s\" % (asset_id, record[\"version\"]))",
+  "new": "        if False:\n            raise AmpError(\"ASSET_VERSION_GAP\", \"%s:v%s\" % (asset_id, record[\"version\"]))"
+ },
+ {
+  "id": "M03",
+  "suite": "Suite01Asset",
+  "file": "assets.py",
+  "note": "unknown resource type check removed",
+  "old": "        if record[\"resource_type\"] not in RESOURCE_TYPES:\n            raise AmpError(\"ASSET_UNKNOWN_TYPE\", str(record[\"resource_type\"]))",
+  "new": "        if False:\n            raise AmpError(\"ASSET_UNKNOWN_TYPE\", str(record[\"resource_type\"]))"
+ },
+ {
+  "id": "M04",
+  "suite": "Suite01Asset",
+  "file": "assets.py",
+  "note": "unknown account check removed",
+  "old": "        if self._accounts and record[\"account_id\"] not in self._accounts:\n            raise AmpError(\"ASSET_UNKNOWN_ACCOUNT\", str(record[\"account_id\"]))",
+  "new": "        if False:\n            raise AmpError(\"ASSET_UNKNOWN_ACCOUNT\", str(record[\"account_id\"]))"
+ },
+ {
+  "id": "M05",
+  "suite": "Suite02Metering",
+  "file": "metering.py",
+  "note": "slot divisor changed from 15 to 10",
+  "old": "    return ts_min // SLOT_MINUTES",
+  "new": "    return ts_min // 10"
+ },
+ {
+  "id": "M06",
+  "suite": "Suite02Metering",
+  "file": "metering.py",
+  "note": "out-of-range guard disabled",
+  "old": "        if kw < 0 or kw > MAX_KW:",
+  "new": "        if False:"
+ },
+ {
+  "id": "M07",
+  "suite": "Suite02Metering",
+  "file": "metering.py",
+  "note": "linear interpolation degenerates to left edge",
+  "old": "            frac = (i - left) / float(right - left)\n            slots[i] = round(slots[left] + (slots[right] - slots[left]) * frac, 1)",
+  "new": "            slots[i] = float(slots[left])"
+ },
+ {
+  "id": "M08",
+  "suite": "Suite02Metering",
+  "file": "metering.py",
+  "note": "conflict slot keeps conflicting value instead of invalidating",
+  "old": "                ledger.append({\"slot\": slot, \"action\": \"drop\", \"reason\": \"conflict\", \"value\": kw})\n                slots[slot] = None",
+  "new": "                ledger.append({\"slot\": slot, \"action\": \"drop\", \"reason\": \"conflict\", \"value\": kw})\n                slots[slot] = kw"
+ },
+ {
+  "id": "M09",
+  "suite": "Suite03Baseline",
+  "file": "baseline.py",
+  "note": "slot count constant off by one",
+  "old": "SLOTS = 96",
+  "new": "SLOTS = 95"
+ },
+ {
+  "id": "M10",
+  "suite": "Suite03Baseline",
+  "file": "baseline.py",
+  "note": "confidence band lower bound becomes upper bound",
+  "old": "    lower = [round(max(0.0, v - w), 1) for v, w in zip(values, spread)]",
+  "new": "    lower = [round(v + w, 1) for v, w in zip(values, spread)]"
+ },
+ {
+  "id": "M11",
+  "suite": "Suite03Baseline",
+  "file": "baseline.py",
+  "note": "baseline version numbering starts at zero",
+  "old": "        stored[\"version\"] = len(self._versions) + 1",
+  "new": "        stored[\"version\"] = len(self._versions)"
+ },
+ {
+  "id": "M12",
+  "suite": "Suite03Baseline",
+  "file": "baseline.py",
+  "note": "unknown baseline method accepted",
+  "old": "        if result.get(\"method\") not in (\"similar_day\", \"regression\"):",
+  "new": "        if False:"
+ },
+ {
+  "id": "M13",
+  "suite": "Suite04Events",
+  "file": "events.py",
+  "note": "illegal state transition allowed",
+  "old": "        if to_state not in LEGAL[ev[\"state\"]]:\n            raise AmpError(\"EVENT_ILLEGAL_TRANSITION\", \"%s:%s->%s\" % (event_id, ev[\"state\"], to_state))",
+  "new": "        if False:\n            raise AmpError(\"EVENT_ILLEGAL_TRANSITION\", \"%s:%s->%s\" % (event_id, ev[\"state\"], to_state))"
+ },
+ {
+  "id": "M14",
+  "suite": "Suite04Events",
+  "file": "events.py",
+  "note": "duplicate event accepted",
+  "old": "        if event_id in self._events:\n            raise AmpError(\"EVENT_DUPLICATE\", event_id)",
+  "new": "        if False:\n            raise AmpError(\"EVENT_DUPLICATE\", event_id)"
+ },
+ {
+  "id": "M15",
+  "suite": "Suite04Events",
+  "file": "events.py",
+  "note": "expire_due never voids overdue events",
+  "old": "            if ev[\"state\"] == \"invited\" and now_min > ev[\"deadline_min\"]:",
+  "new": "            if False:"
+ },
+ {
+  "id": "M16",
+  "suite": "Suite05Bids",
+  "file": "bids.py",
+  "note": "tier gap check removed",
+  "old": "        if lo != cursor:\n            raise AmpError(\"BID_TIER_GAP\", \"%s:%s\" % (lo, cursor))",
+  "new": "        if False:\n            raise AmpError(\"BID_TIER_GAP\", \"%s:%s\" % (lo, cursor))"
+ },
+ {
+  "id": "M17",
+  "suite": "Suite05Bids",
+  "file": "bids.py",
+  "note": "tiered price charges the whole tier regardless of usage",
+  "old": "        take = min(max(kw, lo), hi) - lo",
+  "new": "        take = hi - lo"
+ },
+ {
+  "id": "M18",
+  "suite": "Suite05Bids",
+  "file": "bids.py",
+  "note": "minimum response penalty never applied",
+  "old": "    if not meets:\n        short = required - response_kw",
+  "new": "    if False:\n        short = required - response_kw"
+ },
+ {
+  "id": "M19",
+  "suite": "Suite06Aggregate",
+  "file": "aggregate.py",
+  "note": "region capacity limit ignored",
+  "old": "        if limit is not None:\n            total = min(total, limit)",
+  "new": "        if False:\n            total = min(total, limit)"
+ },
+ {
+  "id": "M20",
+  "suite": "Suite06Aggregate",
+  "file": "aggregate.py",
+  "note": "feeder capacity deduction skipped",
+  "old": "            if fl is not None and sum(caps) > fl:\n                total -= sum(caps) - fl",
+  "new": "            if False:\n                total -= sum(caps) - fl"
+ },
+ {
+  "id": "M21",
+  "suite": "Suite06Aggregate",
+  "file": "aggregate.py",
+  "note": "layered dispatch drops the layer-2 remainder",
+  "old": "    left = first[\"unserved_kw\"]",
+  "new": "    left = 0"
+ },
+ {
+  "id": "M22",
+  "suite": "Suite07Verify",
+  "file": "verify.py",
+  "note": "response amount sign inverted",
+  "old": "    return max(0.0, round(baseline_kw - actual_kw, 2))",
+  "new": "    return round(actual_kw - baseline_kw, 2)"
+ },
+ {
+  "id": "M23",
+  "suite": "Suite07Verify",
+  "file": "verify.py",
+  "note": "assessment deduction ignored",
+  "old": "    net = gross - assessment_cents",
+  "new": "    net = gross"
+ },
+ {
+  "id": "M24",
+  "suite": "Suite07Verify",
+  "file": "verify.py",
+  "note": "per-slot kWh conversion dropped",
+  "old": "        total_kwh += r * 0.25",
+  "new": "        total_kwh += r"
+ },
+ {
+  "id": "M25",
+  "suite": "Suite08Recon",
+  "file": "recon.py",
+  "note": "amount spread comparison disabled",
+  "old": "        if max(vals) - min(vals) > tolerance_cents:",
+  "new": "        if False:"
+ },
+ {
+  "id": "M26",
+  "suite": "Suite08Recon",
+  "file": "recon.py",
+  "note": "trial balance overwrites instead of counting",
+  "old": "        out[item[\"kind\"]] = out.get(item[\"kind\"], 0) + 1",
+  "new": "        out[item[\"kind\"]] = 1"
+ },
+ {
+  "id": "M27",
+  "suite": "Suite08Recon",
+  "file": "recon.py",
+  "note": "checked count reports diff count instead of compared rows",
+  "old": "    return {\"diffs\": diffs, \"checked\": len(keys), \"ok\": len(diffs) == 0}",
+  "new": "    return {\"diffs\": diffs, \"checked\": len(diffs), \"ok\": len(diffs) == 0}"
+ },
+ {
+  "id": "M28",
+  "suite": "Suite09Batch",
+  "file": "batch.py",
+  "note": "idempotent replay rejected as conflict",
+  "old": "            if old[\"seq\"] == seq and old[\"rows\"] == rows:\n                return {\"batch_id\": batch_id, \"replayed\": True, \"version\": old[\"version\"]}",
+  "new": "            if old[\"seq\"] == seq and old[\"rows\"] == rows:\n                raise AmpError(\"BATCH_CONFLICT\", batch_id)"
+ },
+ {
+  "id": "M29",
+  "suite": "Suite09Batch",
+  "file": "batch.py",
+  "note": "sequence gap check removed",
+  "old": "        if seq != self._seq:\n            raise AmpError(\"SEQ_GAP\", str(seq))",
+  "new": "        if False:\n            raise AmpError(\"SEQ_GAP\", str(seq))"
+ },
+ {
+  "id": "M30",
+  "suite": "Suite09Batch",
+  "file": "batch.py",
+  "note": "rollback before confirm no longer works",
+  "old": "    def rollback(self, batch_id):\n        if batch_id in self._staged:",
+  "new": "    def rollback(self, batch_id):\n        if False:"
+ },
+ {
+  "id": "M31",
+  "suite": "Suite10Migration",
+  "file": "migration.py",
+  "note": "unknown table guard removed",
+  "old": "    if table_name not in TABLE_MAP:\n        raise AmpError(\"MIG_UNKNOWN_TABLE\", str(table_name))",
+  "new": "    if False:\n        raise AmpError(\"MIG_UNKNOWN_TABLE\", str(table_name))"
+ },
+ {
+  "id": "M32",
+  "suite": "Suite10Migration",
+  "file": "migration.py",
+  "note": "column names not camelCased",
+  "old": "        out[camel_case(key)] = value",
+  "new": "        out[key] = value"
+ },
+ {
+  "id": "M33",
+  "suite": "Suite10Migration",
+  "file": "migration.py",
+  "note": "dual-run count mismatch no longer reported",
+  "old": "        if len(new_tables[target]) != item[\"rows\"]:\n            issues.append({\"table\": target, \"kind\": \"count_mismatch\", \"expected\": item[\"rows\"],\n                           \"actual\": len(new_tables[target])})\n            continue",
+  "new": "        if False:\n            issues.append({\"table\": target, \"kind\": \"count_mismatch\", \"expected\": item[\"rows\"],\n                           \"actual\": len(new_tables[target])})\n            continue"
+ },
+ {
+  "id": "M34",
+  "suite": "Suite10Migration",
+  "file": "migration.py",
+  "note": "plan total_rows always zero",
+  "old": "\"total_rows\": sum(p[\"rows\"] for p in plan)}",
+  "new": "\"total_rows\": 0}"
+ }
+]

@@ -1,0 +1,11 @@
+--- a/metering.py
++++ b/metering.py
+@@ -39,7 +39,7 @@
+                 ledger.append({"slot": slot, "action": "dedupe", "reason": "duplicate", "value": kw})
+             else:
+                 ledger.append({"slot": slot, "action": "drop", "reason": "conflict", "value": kw})
+-                slots[slot] = None
++                slots[slot] = kw
+             continue
+         slots[slot] = kw
+     for i in range(SLOTS_PER_DAY):

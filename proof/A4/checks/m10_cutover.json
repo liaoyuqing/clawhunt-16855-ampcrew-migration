@@ -1,0 +1,13 @@
+{
+ "cutover": true,
+ "matched": 5,
+ "ok": true,
+ "tables": [
+  "asset",
+  "dr_bid",
+  "dr_event",
+  "meter_reading",
+  "settlement"
+ ],
+ "total_rows": 154
+}

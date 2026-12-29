@@ -1,0 +1,9 @@
+--- a/recon.py
++++ b/recon.py
+@@ -35,5 +35,5 @@
+     """Group diff ledger by kind, count each class."""
+     out = {}
+     for item in diffs:
+-        out[item["kind"]] = out.get(item["kind"], 0) + 1
++        out[item["kind"]] = 1
+     return out

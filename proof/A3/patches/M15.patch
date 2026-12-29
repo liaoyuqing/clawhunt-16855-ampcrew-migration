@@ -1,0 +1,11 @@
+--- a/events.py
++++ b/events.py
+@@ -44,7 +44,7 @@
+     def expire_due(self, now_min):
+         voided = []
+         for event_id, ev in self._events.items():
+-            if ev["state"] == "invited" and now_min > ev["deadline_min"]:
++            if False:
+                 ev["state"] = "void"
+                 self._history.append({"event_id": event_id, "from": "invited", "to": "void",
+                                       "at_min": now_min, "reason": "EXPIRED"})
